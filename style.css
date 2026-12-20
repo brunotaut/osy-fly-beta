@@ -90,7 +90,7 @@
 :root{--ink:#000}
 header{background:#000f;border-bottom:0}
 .platform,.contact{background:transparent;border:0}
-.hero{background-image:linear-gradient(90deg,#000b 0%,#0004 43%,transparent 64%),linear-gradient(0deg,#000 0%,transparent 20%),url('./facility.webp?v=wide');background-position:center,center,right center}
+.hero{background-image:linear-gradient(90deg,#000b 0%,#0004 43%,transparent 64%),linear-gradient(0deg,#000 0%,transparent 20%),url('./hero-tracking.webp');background-position:center,center,right center}
 
 .architecture li{background:transparent;border:0;border-radius:0;padding:0 2px 15px}
 .architecture-art{height:auto;aspect-ratio:240/152;background:none;border-radius:0;stroke-width:.65;stroke-linejoin:round;stroke-linecap:round}
@@ -115,7 +115,7 @@ header{background:#000f;border-bottom:0}
 
 .architecture-art{aspect-ratio:214/156}
 
-.architecture-art image{filter:url(#sensor-yellow)}
+
 
 .audience-icon{stroke:#b3bdb6}
 .audience-icon .signal{stroke:var(--accent);stroke-width:1.35}
@@ -127,7 +127,7 @@ header{background:#000f;border-bottom:0}
 #walkthrough,#components>.wrap,#sectors,#partners{padding-top:clamp(45px,6vw,88px)}
 
 @media(max-width:800px){
- .hero{background-image:linear-gradient(180deg,#000 0%,#000 27%,#0000 60%,#000 100%),url('./facility.webp?v=wide');background-position:center,right bottom;background-repeat:no-repeat;background-size:cover,auto 64%}
+ .hero{background-image:linear-gradient(180deg,#000 0%,#000 27%,#0000 60%,#000 100%),url('./hero-tracking.webp');background-position:center,right bottom;background-repeat:no-repeat;background-size:cover,auto 64%}
  .hero-content{padding-bottom:clamp(230px,45vw,360px)}
 }
 
@@ -136,4 +136,34 @@ header{background:#000f;border-bottom:0}
 }
 @media(max-width:800px){
  .hero{background-size:cover,auto 72%}
+}
+
+
+.architecture-art {
+  aspect-ratio: 3 / 2;
+}
+.scene-sightlines {
+  fill: none;
+  stroke: #e4b658;
+  stroke-width: 1.8;
+  stroke-dasharray: 9 5 2 5;
+  opacity: .8;
+}
+.scene-target {
+  fill: none;
+  stroke: #f96a63;
+  stroke-width: 2.2;
+}
+.scene-target-label {
+  fill: #ff7770;
+  font: 700 15px system-ui, sans-serif;
+  letter-spacing: .08em;
+}
+.scene-response-origin {
+  fill: #483a20;
+  stroke: #ffc000;
+  stroke-width: 2;
+}
+@media (max-width: 520px) {
+  .hero { background-position: center, 88% bottom; }
 }
